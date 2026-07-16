@@ -1,0 +1,109 @@
+Database Management
+
+Create a database: CREATE DATABASE database_name; [00:11:07]
+
+Use a database: USE database_name; [00:12:16]
+
+Drop a database: DROP DATABASE database_name; [00:12:44]
+
+Alter database (Read Only): ALTER DATABASE database_name READ ONLY = 1; [00:13:16]
+
+Table Operations
+
+Create a table: CREATE TABLE table_name (column1 datatype, column2 datatype); [00:14:48]
+
+Rename a table: RENAME TABLE old_name TO new_name; [00:17:41]
+
+Drop a table: DROP TABLE table_name; [00:18:11]
+
+Add a column: ALTER TABLE table_name ADD column_name datatype; [00:18:24]
+
+Rename a column: ALTER TABLE table_name RENAME COLUMN old_name TO new_name; [00:19:37]
+
+Modify a column's data type: ALTER TABLE table_name MODIFY COLUMN column_name datatype; [00:20:13]
+
+Drop a column: ALTER TABLE table_name DROP COLUMN column_name; [00:22:08]
+
+Data Manipulation (CRUD)
+
+Insert a row: INSERT INTO table_name (column1, column2) VALUES (value1, value2); [00:22:58]
+
+Select all data: SELECT * FROM table_name; [00:28:44]
+
+Select specific columns: SELECT column1, column2 FROM table_name; [00:29:10]
+
+Update data: UPDATE table_name SET column_name = new_value WHERE condition; [00:33:54]
+
+Delete rows: DELETE FROM table_name WHERE condition; [00:36:23]
+
+Transactions
+
+Create a save point: COMMIT; [00:38:00]
+
+Undo changes back to the save point: ROLLBACK; [00:38:37]
+
+Constraints
+
+Unique (no duplicates): UNIQUE [00:43:23]
+
+Not Null (cannot be empty): NOT NULL [00:48:09]
+
+Check (must meet a condition): CHECK (condition) [00:50:49]
+
+Default (fallback value): DEFAULT value [00:56:00]
+
+Primary Key (Unique identifier): PRIMARY KEY [01:03:19]
+
+Auto Increment (Increases automatically): AUTO_INCREMENT [01:08:44]
+
+Foreign Key (Link to another table): FOREIGN KEY (column) REFERENCES other_table(column) [01:14:10]
+
+Joins
+
+Inner Join (Matching rows only): SELECT * FROM table1 INNER JOIN table2 ON table1.column = table2.column; [01:21:42]
+
+Left Join (All from left table + matches from right): LEFT JOIN [01:23:50]
+
+Right Join (All from right table + matches from left): RIGHT JOIN [01:24:18]
+
+Functions
+
+Count rows: SELECT COUNT(column) FROM table_name; [01:25:24]
+
+Maximum value: SELECT MAX(column) FROM table_name; [01:26:35]
+
+Minimum value: SELECT MIN(column) FROM table_name; [01:26:53]
+
+Average value: SELECT AVG(column) FROM table_name; [01:27:05]
+
+Sum of values: SELECT SUM(column) FROM table_name; [01:27:14]
+
+Concatenate strings: SELECT CONCAT(column1, ' ', column2) FROM table_name; [01:27:50]
+
+Query Clauses & Operators
+
+Logical Operators: AND, OR, NOT, BETWEEN, IN [01:30:30]
+
+Wildcards: % (any number of characters), _ (one character) used with the LIKE operator [01:35:40]
+
+Order results: ORDER BY column_name ASC|DESC; [01:39:23]
+
+Limit results: LIMIT number OFFSET number; [01:42:05]
+
+Grouping rows: GROUP BY column_name; [02:18:53]
+
+Grand total row: WITH ROLLUP [02:23:57]
+
+Advanced Features
+
+Combine select statements: UNION [01:45:13]
+
+Virtual tables (Views): CREATE VIEW view_name AS SELECT ...; [01:59:44]
+
+Faster searching (Indexes): CREATE INDEX index_name ON table_name (column_name); [02:06:49]
+
+Query inside a query (Subquery): SELECT * FROM table WHERE column = (SELECT ...); [02:11:12]
+
+Stored Procedures (Saved scripts): CREATE PROCEDURE procedure_name() BEGIN ... END; [02:35:30]
+
+Triggers (Automated actions): CREATE TRIGGER trigger_name BEFORE/AFTER INSERT/UPDATE/DELETE ON table FOR EACH ROW ... [02:44:40]
